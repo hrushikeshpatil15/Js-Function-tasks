@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Square Calculator</title>
+</head>
+<body>
+    <div style="text-align: center;">
+
+<h2>Square of a Number</h2>
+
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="findSquare()">Find Square</button>
+
+<h3 id="result"></h3>
+<div/>
+
+<script>
+function findSquare() {
+    let num = Number(document.getElementById("num").value);
+    let square = num * num;
+    document.getElementById("result").innerHTML = "Square = " + square;
+}
+</script>
+
+</body>
+</html>
